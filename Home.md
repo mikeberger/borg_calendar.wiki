@@ -1,1 +1,2 @@
-Welcome to the borg_calendar wiki!
+[About the Author]
+
