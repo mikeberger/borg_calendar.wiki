@@ -1,9 +1,11 @@
 Name: Mike Berger
+
 Location: New Jersey, USA
+
 Occupation: Software Developer (Resume: HTML PDF )
 
-i_flem@users.sourceforge.net
-i_flem6@hotmail.com 
+* i_flem@users.sourceforge.net
+* i_flem6@hotmail.com 
 
 I've been a developer ever since I got my Apple II+ in 1978. I programmed it to play gin rummy in the first week. (it still boots up and plays lemonade stand perfectly today). I've worked at a large software company for 25 years mainly as a lead developer for large-scale C/C++ and Java/JEE projects.
 
