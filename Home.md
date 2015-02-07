@@ -1,4 +1,8 @@
-[[About the Author]]
+> Feb 7 2015 -- My previous website has technical difficulties. I am migrating to use Github....
 
-[[Linux Peculiarities]]
+* [[About the Author]]
+
+* [[Linux Peculiarities]]
+
+* [[Borg and Caldav]]
 
