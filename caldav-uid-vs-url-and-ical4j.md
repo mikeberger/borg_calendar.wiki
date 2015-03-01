@@ -12,3 +12,5 @@ Some examples:
 * owncloud 7.0 UI UID=**21a5f5a0dd** URL=**owncloud-79d5972b268e23190eec54a1f7db788a.ics** (uh-oh)
 
 Borg has been changed to save the URL. Borg is now incompatible with the official versions of ical4j-connector and now requires a custom version (available on github) that treats the caldav URL separately from UID.
+
+If you check out Borg from git, it will not build. You will need to first check out ical4j-connector from https://github.com/mikeberger/ical4j-connector.git and to a maven clean install with it.
