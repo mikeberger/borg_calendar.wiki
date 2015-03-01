@@ -9,6 +9,6 @@ Some examples:
 * BORG UID=3@BORGA-1425232956056 URL=3@BORGA-1425232956056.ics
 * Thunderbird/Lightning UID=8321f9d7-5850-42c6-8568-b94a3f27dbae URL=8321f9d7-5850-42c6-8568-b94a3f27dbae.ics
 * Caldav-Sync (Android) UID=ce16b1ab-5260-4120-9c16-01da49be2d62 URL=ce16b1ab-5260-4120-9c16-01da49be2d62.ics
-* owncloud 7.0 UI UID=21a5f5a0dd URL=owncloud-79d5972b268e23190eec54a1f7db788a.ics (uh-oh)
+* owncloud 7.0 UI UID=**21a5f5a0dd** URL=**owncloud-79d5972b268e23190eec54a1f7db788a.ics** (uh-oh)
 
-
+Borg has been changed to save the URL. Borg is now incompatible with the official versions of ical4j-connector and now requires a custom version (available on github) that treats the caldav URL separately from UID.
