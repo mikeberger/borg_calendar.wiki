@@ -1,16 +1,12 @@
 There are a few areas where Java has some rough edges on Linux. I'll keep a running list here so folks don't waste time trying to track them down:
 
- 
-
 * Some text labels are truncated. They only partly appear and end with "...". No matter how the UI is resized, the labels stubbornly refuse to appear. 
 
 This is almost certainly due to bad font metrics. Some of the fonts on linux don't report their size correctly. The solution is to try other fonts until the problem goes away. I use FreeSans and it seems to work perfectly.
 
-08/27/11 - I found that OpenJDK fails to calculate font metrics properly, but Sun Java is fine. The fix to the many font related issues is to use Sun Java.
+08/27/11 - I found that OpenJDK fails to calculate font metrics properly, but Oracle Java is fine. The fix to the many font related issues is to use Oracle Java.
 
 * The Week View is very sluggish when the option to Draw Gradient boxes is on. It is more apparent on older machines and depends on the graphics adapter.
-
- 
 
 There is no work around for this besides turning off the option. It seems that the Java/Swing graphics code is less optimized on Linux and has trouble drawing the gradient boxes quickly enough. Windows users will not see this issue.
 
@@ -24,7 +20,7 @@ This is a known problem with the third-party installer that Borg uses:  http://s
 
 * There is no sound when reminders pop up.
 
-The Sun version of Java has problems with some of the sound servers on Linux. If you are using the sun JRE on linux and have problems, you can switch to the open-jdk version of java and see if the problems go away. Open-jdk has better support for linux sound.
+The Oracle version of Java has problems with some of the sound servers on Linux. If you are using the sun JRE on linux and have problems, you can switch to the open-jdk version of java and see if the problems go away. Open-jdk has better support for linux sound.
 
 * BORG uses huge amounts of memory on Linux.
 
@@ -36,10 +32,10 @@ That should keep BORG limited to 128MB or less and should get the JVM to do more
 
 * BORG Crashes with Open-JDK. Pulse Audio Runtime exception appears in .borg.err
 
- There is a bug in pulse-java.jar that is part of open-jdk. It causes BORG to lock up when playing the pop up reminder sound (randomly). I downloaded the open-jdk source and made a bootleg copy of pulse-java.jar that fixes this. Send email to i_flem@users.sourceforge.net if you want  a copy. Otherwise, you can turn off sound or switch to the sun-jdk and see if sound works for you with the sun-jdk.
+ There is a bug in pulse-java.jar that is part of open-jdk. It causes BORG to lock up when playing the pop up reminder sound (randomly). Send email to i_flem@users.sourceforge.net if you want  a copy. Otherwise, you can turn off sound or switch to oracle java.
 
 10/3/11 - It looks like version 6b23 of openjdk fixes this issue. 
 
 * Printing is all messed up. Printouts are missing most of the text and are drawn improperly.
 
-See Item 1 above. The font metrics are used to calculate many of the drawing parameters when printing. Switch from OpenJDK to Sun Java to fix this.
+See Item 1 above. The font metrics are used to calculate many of the drawing parameters when printing. Switch from OpenJDK to Oracle Java to fix this.
