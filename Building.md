@@ -13,8 +13,6 @@ and do an mvn clean install to put the library in your local maven repository.
 You need to build the 0.9.4.3-borg branch and not the master branch.
 
 
-Building
---------
 BORG is built using maven. If you have installed the maven command line, then you can build from the top level
 BORGCalendar folder using: mvn clean install
 
