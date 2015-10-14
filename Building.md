@@ -6,13 +6,6 @@ BORG consists of a single Maven Project - BORGCalendar, which contains a number 
 To import into Eclipse, use the Eclipse option to import existing maven projects. This will create an eclipse
 project for each maven module.
 
-BORG currently requires a custom built version of the ical4j-connector libraries.
-
-To build this version of ical4j-connector, download from Git here: https://github.com/mikeberger/ical4j-connector/tree/0.9.4.3-borg
-and do an mvn clean install to put the library in your local maven repository.
-You need to build the 0.9.4.3-borg branch and not the master branch. Also, run maven with the -DskipTests option.
-
-
 BORG is built using maven. If you have installed the maven command line, then you can build from the top level
 BORGCalendar folder using: mvn clean install
 
