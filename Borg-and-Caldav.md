@@ -22,7 +22,6 @@ _**UPDATE 11/27/14 - I am now using OwnCloud as the Caldav server. Owncloud cont
     * Base Path is the root path for Baikal - wherever you installed it. So, if you installed Baikal under /baikal, then the path is /baikal.
     * User is from step 2.
     * CALDAV Calendar should be "default".
-    * The second calendar for Todos can be anything or blank if you don't want this.
     * Principal path is the path to query principals. For Baikal this is /cal.php/principals.
     * User path is the path to find calendars. For Baikal it is /cal.php/calendars.
     * The Principal and User paths vary for other CALDAV server types. If you need these paths for a particular server, then email me and I can try to find them.
