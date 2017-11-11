@@ -4,8 +4,6 @@
 
 * [Issue Tracker](https://github.com/mikeberger/borg_calendar/issues)
 
-* [Discussion](https://sourceforge.net/p/borg-calendar/discussion/)
-
 * [[About the Author]]
 
 * [[Linux Peculiarities]]
