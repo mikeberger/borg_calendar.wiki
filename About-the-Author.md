@@ -5,7 +5,6 @@ Location: New Jersey, USA
 Occupation: Software Developer (Resume: [HTML](http://mbcsoft.com/MichaelBergerResume.htm) [PDF](http://mbcsoft.com/MichaelBergerResume.pdf))
 
 * i_flem@users.sourceforge.net
-* i_flem6@hotmail.com 
 
 I've been a developer ever since I got my Apple II+ in 1978. I programmed it to play gin rummy in the first week. (it still plays perfectly today). I've worked at a large software company for 27 years mainly as a lead developer for large-scale C/C++ and Java/JEE projects.
 
