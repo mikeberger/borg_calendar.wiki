@@ -2,7 +2,7 @@ Name: Mike Berger
 
 Location: New Jersey, USA
 
-Occupation: Software Developer (Resume: [HTML](http://mbcsoft.com/MichaelBergerResume.htm) [PDF](http://mbcsoft.com/MichaelBergerResume.pdf))
+Occupation: Software Developer (Resume: [PDF](http://mbcsoft.com/MichaelBergerResume.pdf))
 
 * i_flem@users.sourceforge.net
 
